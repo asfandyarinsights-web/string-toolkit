@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="app.css">
+    <title>String Toolkit</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><img src="images/toolkitimg.svg" width="35"  alt="logo"></li>
+                <li><a class="btn" href="#tool-button">6 Everyday string tools</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- INPUT AREA -->
+        <section id="input-area">
+            <div class="text-container">
+                <div class="text-area">
+                    <div>
+                        <p>Your Text</p>
+                    </div>
+                    <textarea name="string" id="text-area" cols="30" rows="5" placeholder="Paste or type your text"></textarea>
+                </div>
+                <div class="insights">
+                    <ul>
+                        <li><p id="characters">Characters :</p></li>
+                        <li><p id="words">Words :</p></li>
+                        <li><p id="lines">Lines :</p></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="tool-button">
+            <div class="tool-container">
+                <div class="tool">
+                    <button id="btn-capitalize" data-tool="capitalize" class="btn btn-primary">Fix Capitalization</button>
+                    <p>Sentence Case, title case, or All Caps</p>
+                </div>
+                <div class="tool">
+                    <button id="btn-spaces" data-tool="spaces" class="btn btn-primary">Clean Up Spaces</button>
+                    <p>Trim And Collapse Extra Spaces</p>
+                </div>
+                <div class="tool">
+                    <button id="btn-count" data-tool="count" class="btn btn-primary">Word Counter</button>
+                    <p>Word, Sentences, Reading time</p>
+                </div>
+                <div class="tool">
+                    <button id="btn-replace" data-tool="replace" class="btn btn-primary">Find & Replace</button>
+                    <p>Swap any word or phrase in one click</p>
+                </div>
+                <div class="tool">
+                    <button id="btn-reverse" data-tool="reverse" class="btn btn-primary">Reverse Text</button>
+                    <p>Flip characters or other words order</p>
+                </div>
+                <div class="tool">
+                    <button id="btn-extract" data-tool="extract" class="btn btn-primary">Extract emails/Urls</button>
+                    <p>Pull out all emails and links instantly</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="output-area">
+            <div id="FindBox" class="find-replace-container">
+                <p>Find & Replace</p>
+                <div class="inputs">
+                    <input id="find-text" type="text" placeholder="Find...">
+                    <input id="replace-with" type="text" placeholder="Replace With...">
+                    <button id="findreplacebtn" class="btn btn-primary">Run</button>
+                </div>
+            </div>
+            <div class="output">
+                <div class="output-header">
+                    <p>Output</p>
+                    <button class="btn btn-primary" id="copy">Copy</button>
+                </div>
+                <div id="result-div" class="output-result">
+                    <!-- Output Apears here -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
